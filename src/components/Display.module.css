@@ -1,0 +1,10 @@
+.display {
+  background-color: rgb(157, 243, 243);
+  margin: 10px auto;
+  display: block;
+  width: 90%;
+  height: 55px;
+  font-size: 35px;
+  text-align: right;
+  padding: 5px 10px;
+}

@@ -1,0 +1,6 @@
+.heading {
+  display: flex;
+  justify-content: center;
+  color: brown;
+  font-size: 200%;
+}

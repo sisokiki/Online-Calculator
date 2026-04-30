@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.calculator {
+  justify-content: center;
+  width: 350px;
+  background-color: rgb(236, 206, 149);
+  border: 1px solid rgb(213, 117, 117);
+  border-radius: 8px;
+  padding: 10px;
+}
